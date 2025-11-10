@@ -1,0 +1,93 @@
+:root {
+  --color-active: #00acdc;
+  --color-text: #000;
+  --color-background: #fff;
+  --color-shadow: #0000000d;
+  --font-family: "Roboto", sans-serif;
+  --font-weight: 500;
+  --font-size: 12px;
+  --line-height: 1;
+  --letter-spacing: 0;
+  --header-padding-x: 50px;
+  --logo-width: 40px;
+  --active-line-height: 4px;
+  --active-line-radius: 8px;
+  --link-margin-left: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text);
+}
+
+header {
+  padding: 0 var(--header-padding-x);
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+header > a {
+  display: block;
+}
+
+header > a img {
+  width: var(--logo-width);
+  height: var(--logo-width);
+  display: block;
+}
+
+nav ul {
+  align-items: center;
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  display: block;
+}
+
+nav li:not(:first-child) {
+  margin-left: var(--link-margin-left);
+}
+
+nav a {
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  letter-spacing: var(--letter-spacing);
+  color: var(--color-text);
+  text-transform: uppercase;
+  line-height: 60px;
+  text-decoration: none;
+  display: block;
+  position: relative;
+}
+
+nav a.is-active {
+  color: var(--color-active);
+}
+
+nav a.is-active:after {
+  content: "";
+  width: var(--active-line-width);
+  height: var(--active-line-height);
+  background-color: var(--color-active);
+  border-radius: var(--active-line-radius);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+nav a:hover {
+  color: var(--color-active);
+  transition: color .3s;
+}
+/*# sourceMappingURL=index.2cdaf7bc.css.map */
